@@ -1,0 +1,1 @@
+package twentyseven.collections.unmodifiable;

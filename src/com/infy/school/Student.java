@@ -1,5 +1,9 @@
 package com.infy.school;
 
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
 public class Student {
 
 	private int id;
@@ -18,13 +22,11 @@ public class Student {
 	
 	public static void main(String[] args) {
 
-		// default constructor 
-		Student studentObject1 = new Student();
-		System.out.print(studentObject1 .getName() + ": " + studentObject1.getId());
-		
-		//Paramterized Construcotr
-		Student studentObject2 = new Student(103, "Anastasia");
-		System.out.print(studentObject2 .getName() + ": " + studentObject2.getId());
+		List<String> modifiableList = new ArrayList<>();
+		modifiableList.add("Hello");
+		modifiableList.add("Goodybye");
+
+		List<String> unmodifiableList = Collections.unmodifiableList(modifiableList);
 	}
 
 
